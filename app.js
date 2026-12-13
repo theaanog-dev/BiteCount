@@ -112,7 +112,7 @@ function svgTally(k){
   if(k===5)l+='<line x1="1" y1="24" x2="33" y2="8"/>';
   return `<svg width="${k>=4?34:8+k*7}" height="32" viewBox="0 0 ${k>=4?34:8+k*7} 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">${l}</svg>`;
 }
-const logo=`<img src="blob:https://www.messenger.com/36545a79-b63e-4f6b-a7d3-03cb8cf3c686" alt="BiteCount logo">`;
+const logo='<img src="logo.jpg" alt="BiteCount logo">';
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)};
 const statusPill=shop=>isOpen(shop)?'':'<span class="pill bad">Closed</span>';
 const payOpts=shop=>{const p=(shop.settings&&shop.settings.payments)||{cash:true,gcash:'',maya:''};const o=[];if(p.cash)o.push({k:'cash',label:'Cash',sub:'Pay at pickup'});if(p.gcash)o.push({k:'gcash',label:'GCash',sub:'E-wallet',num:p.gcash});if(p.maya)o.push({k:'maya',label:'Maya',sub:'E-wallet',num:p.maya});return o.length?o:[{k:'cash',label:'Cash',sub:'Pay at pickup'}]};
