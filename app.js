@@ -164,7 +164,6 @@ function vHome(){
       <h1 style="margin-top:10px">Reserve lunch before the break starts.</h1>
       <p class="lead">Pick a canteen, choose your meal and a pickup time ahead of the day. Each canteen sees exactly how many of each dish to cook, and you spend your break eating instead of standing in line.</p>
       <div class="row" style="margin-top:22px"><a class="btn tally" href="#shops">Browse canteens</a><a class="btn ghost" href="#register">Open a canteen account</a></div>
-    </div>
   </section>
   <section class="stack"><div class="row sp"><h2>Canteens on campus</h2><a href="#shops">See all</a></div><div class="grid g3">${db.shops.slice(0,3).map(shopCard).join('')}</div></section>
   <section class="stack"><h2>How it works</h2>
