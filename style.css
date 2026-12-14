@@ -28,7 +28,7 @@ main.wrap{padding-block:28px 56px;display:flex;flex-direction:column;gap:28px}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap;padding-block:6px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brand);font:800 1.35rem var(--display);margin-right:auto}
-.brand img{height:50px;width:auto;filter:var(--logo-glow)}
+.brand .mark{height:44px;width:auto;flex:none;filter:var(--logo-glow)}
 .brand b{color:var(--leaf);font-weight:800}
 .nav{display:flex;gap:2px;flex-wrap:wrap}
 .nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
@@ -64,7 +64,7 @@ main.wrap{padding-block:28px 56px;display:flex;flex-direction:column;gap:28px}
 .pill.Cancelled,.pill.bad{background:var(--bad-soft);color:var(--bad)}
 .pill.good{background:var(--good-soft);color:var(--ok)}
 /* hero */
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding-block:12px}
+.hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding-block:12px}
 .hero p.lead{font-size:1.15rem;color:var(--muted);max-width:52ch;margin-top:14px}
 .board{background:var(--ink);color:var(--bg);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px}
 :root[data-theme="dark"] .board,:root:not([data-theme="light"]) .board{}
@@ -150,7 +150,7 @@ footer{border-top:1px solid var(--line);padding-block:22px;color:var(--muted);fo
   body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
   .top .wrap{min-height:56px;flex-wrap:nowrap}
   .brand{font-size:1.15rem;gap:8px}
-  .brand img{height:40px}
+  .brand .mark{height:36px}
   .bar-r{gap:6px}
   .bar-r .uname{display:none}
   .top .nav{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}

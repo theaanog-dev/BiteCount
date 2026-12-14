@@ -112,7 +112,7 @@ function svgTally(k){
   if(k===5)l+='<line x1="1" y1="24" x2="33" y2="8"/>';
   return `<svg width="${k>=4?34:8+k*7}" height="32" viewBox="0 0 ${k>=4?34:8+k*7} 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">${l}</svg>`;
 }
-const logo='<img src="logo.jpg" alt="BiteCount logo">';
+const logo='<svg class="mark" viewBox="0 0 240 180" aria-hidden="true"><rect x="5" y="11" width="220" height="161" rx="30" fill="#FFF4E8" stroke="#42281F" stroke-width="10"/><path d="M135 11V172M135 91H225" fill="none" stroke="#42281F" stroke-width="8"/><circle cx="70" cy="95" r="45" fill="#F57C00"/><circle cx="70" cy="95" r="32" fill="#FFA733"/><circle cx="98" cy="64" r="14" fill="#FFF4E8"/><path d="M70 74V95L86 105" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M188 46L198 22" stroke="#42281F" stroke-width="6" stroke-linecap="round"/><path d="M161 41H197L192 79H166Z" fill="#FFA733"/><path d="M161 41H197L196 50H162Z" fill="#F57C00"/><g stroke="#6D4C41" stroke-width="6" stroke-linecap="round" fill="none"><path d="M156 108V120Q165 132 174 120V108M165 108V157M196 130V157"/></g><ellipse cx="196" cy="119" rx="9" ry="13" fill="#6D4C41"/><circle cx="215" cy="23" r="20" fill="#2E7D32" stroke="#fff" stroke-width="5"/><path d="M206 23L213 30L225 16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)};
 const statusPill=shop=>isOpen(shop)?'':'<span class="pill bad">Closed</span>';
 const payOpts=shop=>{const p=(shop.settings&&shop.settings.payments)||{cash:true,gcash:'',maya:''};const o=[];if(p.cash)o.push({k:'cash',label:'Cash',sub:'Pay at pickup'});if(p.gcash)o.push({k:'gcash',label:'GCash',sub:'E-wallet',num:p.gcash});if(p.maya)o.push({k:'maya',label:'Maya',sub:'E-wallet',num:p.maya});return o.length?o:[{k:'cash',label:'Cash',sub:'Pay at pickup'}]};
@@ -165,7 +165,6 @@ function vHome(){
       <p class="lead">Pick a canteen, choose your meal and a pickup time ahead of the day. Each canteen sees exactly how many of each dish to cook, and you spend your break eating instead of standing in line.</p>
       <div class="row" style="margin-top:22px"><a class="btn tally" href="#shops">Browse canteens</a><a class="btn ghost" href="#register">Open a canteen account</a></div>
     </div>
-    <div class="herologo">${logo}</div>
   </section>
   <section class="stack"><div class="row sp"><h2>Canteens on campus</h2><a href="#shops">See all</a></div><div class="grid g3">${db.shops.slice(0,3).map(shopCard).join('')}</div></section>
   <section class="stack"><h2>How it works</h2>
